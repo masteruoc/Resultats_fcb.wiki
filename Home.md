@@ -1,4 +1,5 @@
 L'únic compoment del grup sóc jo mateix: Oriol Via
+
 El repositori te tres carpetes:
 
 PDF: A on es troba l'informe de la pràctica en PDF
